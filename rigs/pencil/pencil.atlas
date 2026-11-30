@@ -1,0 +1,20 @@
+pencil.png
+	size: 2380,1920
+	filter: Linear,Linear
+	pma: false
+Torso
+	bounds: 0,0,846,1920
+Left_Hand
+	bounds: 848,0,303,491
+Right_Hand
+	bounds: 1153,0,330,413
+Right_Eye
+	bounds: 1485,0,164,297
+Left_Eye
+	bounds: 1651,0,189,291
+Mouth
+	bounds: 1842,0,306,248
+Left_Eye_Brow
+	bounds: 2150,0,122,126
+Right_Eye_Brow
+	bounds: 2274,0,104,96
